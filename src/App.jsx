@@ -1,5 +1,5 @@
 import { useState } from "react";
-import "./App2.css";
+import "./App.css";
 
 
 
@@ -35,7 +35,7 @@ return (
 
 
 
-function App1() {
+function App() {
   const [task, setTask] = useState("");
   const [todos, setTodos] = useState([]);
 
@@ -86,4 +86,4 @@ function App1() {
 }
 
 
-export default counter;
+export default App;
